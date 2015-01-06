@@ -39,7 +39,9 @@ I do not expect problems from the static version, as I have done d3 scatter plot
 **Short review of similar visualisations in terms of features and possibly technical aspects:**
 
 http://bl.ocks.org/mbostock/3887118
-shows  the basics of a static graph with only position encoding
+shows  the basics of a static scatter graph with only position encoding.
 
 http://jsfiddle.net/47TtN/18/
-has some very basic animation based on position changing
+has some very basic animation based on position changing.
+
+Both visualisations are made with d3.
