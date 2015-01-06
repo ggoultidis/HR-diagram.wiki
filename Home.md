@@ -16,6 +16,7 @@ The user will be able to read the luminosities, effective temperature and size o
 
 **A preliminary picture of what the graph will look like:**
 ![Picture from wikipedia](https://github.com/ggoultidis/HR-diagram/blob/master/Hertzsprung-Russel_StarData.png)
+
 (Picture from wikipedia)
 
 **Sort of data sets and data sources needed, getting the data into the right form:**
