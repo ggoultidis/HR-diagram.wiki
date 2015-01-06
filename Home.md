@@ -16,3 +16,7 @@ The user will be able to read the luminosities, effective temperature and size o
 
 **A preliminary picture of what the graph will look like:**
 ![Picture from wikipedia](https://github.com/ggoultidis/HR-diagram/blob/master/Hertzsprung-Russel_StarData.png)
+(Picture from wikipedia)
+
+**Sort of data sets and data sources needed, getting the data into the right form:**
+Ideally, I would like to have theoretical data of luminosity, eff. temperature, radius and mass of up to 200 stars from a cluster. I would also like to have these data from as many points in time as possible (not much more than 100, though) for the  stellar evolution animation.
