@@ -37,5 +37,9 @@ The code will mainly be in JavaScript with some addition of HTLM5 and CSS3. I ex
 I do not expect problems from the static version, as I have done d3 scatter plots before. The only thing that changes is the fine tuning of all variables. The tricky part is the animation. Having it run smoothly, with all variable changes in sync and start/stop and draw paths on demand, will be slightly harder. I hope to overcome potential problems by making the most out of the help from the assistants together with extensive reading on d3 and the occasional youtube tutorial. 
 
 **Short review of similar visualisations in terms of features and possibly technical aspects:**
+
 http://bl.ocks.org/mbostock/3887118
 shows  the basics of a static graph with only position encoding
+
+http://jsfiddle.net/47TtN/18/
+has some very basic animation based on position changing
