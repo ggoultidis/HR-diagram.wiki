@@ -20,14 +20,18 @@ The user will be able to read the luminosities, effective temperature and size o
 (Picture from wikipedia)
 
 **Sort of data sets and data sources needed, getting the data into the right form:**
+
 Ideally, I would like to have theoretical data of luminosity, eff. temperature, radius and mass of up to 200 stars from a cluster. I would also like to have these data from as many points in time as possible (not much more than 100, though) for the  stellar evolution animation.
 
 **What separate parts of the application can be defined (decomposing the problem) and how these should work together:**
+
 All 4 variables(luminosity, eff. temperature, radius and mass) change in the animation so it is imperative  
 that the change is smooth and well synced with the potential drawing of path.
 
 **How the platform will facilitate creating this visualisation, and what external components (APIs) you need to make certain features possible**
+
 The code will mainly be in JavaScript with some addition of HTLM5 and CSS3. I expect extensive use of the d3 library.
 
 **Potential problems that may arise during development and what possibilities you have to overcome these**
+
 I do not expect problems from the static version, as I have done d3 scatter plots before. The only thing that changes is the fine tuning of all variables. The tricky part is the animation. Having it run smoothly, with all variable changes in sync and start/stop and draw paths on demand, will be slightly harder. I hope to overcome potential problems by making the most out of the help from the assistants together with extensive reading on d3 and the occasional youtube tutorial. 
