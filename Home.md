@@ -15,3 +15,4 @@ The second stage of the project will be to introduce animation on the graph, hav
 The user will be able to read the luminosities, effective temperature and size of 30 till 80 stars, while being able to also deduce the type of stars (e.g. main sequence, giant, supergiant, subgiant, white dwarf ...) and possibly their spectral types (encoded by colour). The users will also be able to follow the stellar evolution of star(s) of his choosing by seeing the track those star(s) make on the graph
 
 **A preliminary picture of what the graph will look like:**
+![Picture from wikipedia](https://github.com/ggoultidis/HR-diagram/blob/master/Hertzsprung-Russel_StarData.png)
