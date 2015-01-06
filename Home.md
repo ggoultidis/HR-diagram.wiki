@@ -1,1 +1,2 @@
-Welcome to the HR-diagram wiki!
+## Hertzsprung–Russell visualisation 
+### by George Goultidis, UvA, Minor Programming
