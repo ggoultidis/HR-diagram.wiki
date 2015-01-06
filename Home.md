@@ -11,6 +11,7 @@ I will be using theoretical data and following the astronomical tradition will m
 The second stage of the project will be to introduce animation on the graph, having stars moving and changing size, as they evolve in time. The last step, would be to enable the user to select one or multiple stars and be presented with their path on the graph as they evolve.
 
 **Features exposed to the end user, problem solved for the user:**
+
 The user will be able to read the luminosities, effective temperature and size of 30 till 80 stars, while being able to also deduce the type of stars (e.g. main sequence, giant, supergiant, subgiant, white dwarf ...) and possibly their spectral types (encoded by colour). The users will also be able to follow the stellar evolution of star(s) of his choosing by seeing the track those star(s) make on the graph
 
 **A preliminary picture of what the graph will look like:**
