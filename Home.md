@@ -60,4 +60,5 @@ Extra optional(in descending priority):
 
 3. Getting characteristics of stars as they evolve on the side of the diagram. This includes mass, volume, period (for binary), composition and phase.
 
-4. Diagram of Composition profile (Y-axis: element percentage, X-axis: Mass, animation over time) 
+4. Diagram of Composition profile (Y-axis: element percentage, X-axis: Mass, animation over time)
+ 
