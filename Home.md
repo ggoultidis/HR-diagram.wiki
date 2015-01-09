@@ -53,7 +53,7 @@ Both visualisations are made with d3.
 **Minimum viable product:**
 Everything discussed above would be the minimum viable product. That includes the HR diagram static visualisation, the animation (with stat/pause) and the line drawing.
 
-Extra optional(in descending priority): 
+Optional (in descending priority): 
 
 1. Lines denoting equal radius on the diagram (one for each order of magnitude)
 
