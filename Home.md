@@ -55,6 +55,9 @@ Everything discussed above would be the minimum viable product. That includes th
 
 Extra optional(in descending priority): 
 1. Lines denoting equal radius on the diagram (one for each order of magnitude)
+
 2. A menu where you can select the stars you want to see.
+
 3. Getting characteristics of stars as they evolve on the side of the diagram. This includes mass, volume, period (for binary), composition and phase.
+
 4. Diagram of Composition profile (Y-axis: element percentage, X-axis: Mass, animation over time) 
