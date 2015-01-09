@@ -23,6 +23,8 @@ The user will be able to read the luminosities, effective temperature and size o
 
 Ideally, I would like to have theoretical data of luminosity, eff. temperature, radius and mass of up to 200 stars from a cluster. I would also like to have these data from as many points in time as possible (not much more than 100, though) for the  stellar evolution animation.
 
+In practice, after talking to Ylva Gotberg (UvA) I will be getting around 50 stars of 20 till 40 solar masses (of which 25 part of binary systems) and 20000 points in time.
+
 **What separate parts of the application can be defined (decomposing the problem) and how these should work together:**
 
 All 4 variables(luminosity, eff. temperature, radius and mass) change in the animation so it is imperative  
@@ -45,3 +47,14 @@ http://jsfiddle.net/47TtN/18/
 has some very basic animation based on position changing.
 
 Both visualisations are made with d3.
+
+### Design document
+
+**Minimum viable product:**
+Everything discussed above would be the minimum viable product. That includes the HR diagram static visualisation, the animation (with stat/pause) and the line drawing.
+
+Extra optional(in descending priority): 
+1. Lines denoting equal radius on the diagram (one for each order of magnitude)
+2. A menu where you can select the stars you want to see.
+3. Getting characteristics of stars as they evolve on the side of the diagram. This includes mass, volume, period (for binary), composition and phase.
+4. Diagram of Composition profile (Y-axis: element percentage, X-axis: Mass, animation over time) 
