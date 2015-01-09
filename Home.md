@@ -12,7 +12,7 @@ The second stage of the project will be to introduce animation on the graph, hav
 
 **Features exposed to the end user, problem solved for the user:**
 
-The user will be able to read the luminosities, effective temperature and size of 30 till 80 stars, while being able to also deduce the type of stars (e.g. main sequence, giant, supergiant, subgiant, white dwarf ...) and possibly their spectral types (encoded by colour). The users will also be able to follow the stellar evolution of star(s) of his choosing by seeing the track those star(s) make on the graph
+The user will be able to read the luminosities, effective temperature and size of up to 50 stars, while being able to also deduce the type of stars (e.g. main sequence, giant, supergiant, subgiant, white dwarf ...) and possibly their spectral types (encoded by colour). The users will also be able to follow the stellar evolution of star(s) of his choosing by seeing the track those star(s) make on the graph
 
 **A preliminary picture of what the graph will look like:**
 ![Picture from wikipedia](https://github.com/ggoultidis/HR-diagram/blob/master/Hertzsprung-Russel_StarData.png)
@@ -47,8 +47,6 @@ http://jsfiddle.net/47TtN/18/
 has some very basic animation based on position changing.
 
 Both visualisations are made with d3.
-
-### Design document
 
 **Minimum viable product:**
 Everything discussed above would be the minimum viable product. That includes the HR diagram static visualisation, the animation (with stat/pause) and the line drawing.
