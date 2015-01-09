@@ -49,6 +49,7 @@ has some very basic animation based on position changing.
 Both visualisations are made with d3.
 
 **Minimum viable product:**
+
 Everything discussed above would be the minimum viable product. That includes the HR diagram static visualisation, the animation (with stat/pause) and the line drawing.
 
 Optional (in descending priority): 
