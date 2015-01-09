@@ -54,6 +54,7 @@ Both visualisations are made with d3.
 Everything discussed above would be the minimum viable product. That includes the HR diagram static visualisation, the animation (with stat/pause) and the line drawing.
 
 Extra optional(in descending priority): 
+
 1. Lines denoting equal radius on the diagram (one for each order of magnitude)
 
 2. A menu where you can select the stars you want to see.
