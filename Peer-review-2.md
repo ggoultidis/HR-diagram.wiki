@@ -14,5 +14,5 @@
 * Expressions: Expressions may be a bit complex but datatypes are appropriate (level 2) 
 
 ### Structure:
-* Decomposition: Routines are separated, code is mainly unique (level 3)
-* Modularisation: Few modules present, due to shortness of code. Their tasks are clear, though (level 3)
+* Decomposition: Routines are separated, code is mainly unique, more usage of function could be present (level 3)
+* Modularisation: Not enough modules present, for the expansion of the existing code. (level 2)
